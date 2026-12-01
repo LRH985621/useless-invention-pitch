@@ -1,0 +1,10 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+
+// Meet the Umbrella Hat 2.0: a hat with a built-in umbrella that keeps your
+// head dry while funneling all the rain straight down your neck, because
+// your shoulders were feeling left out.
+const ENTRY =
+  "Meet the Umbrella Hat 2.0: a hat with a built-in umbrella that keeps your head dry while funneling all the rain straight down your neck, because your shoulders were feeling left out.";
+
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", ENTRY, "utf8");
